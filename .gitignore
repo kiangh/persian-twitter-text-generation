@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+
+# ML artifacts (never upload)
+*.h5
+*.pkl
+*.joblib
+
+# Logs & env
+*.log
+.env
+
